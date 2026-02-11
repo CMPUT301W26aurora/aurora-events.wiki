@@ -15,8 +15,8 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |- Tags that denote the type of event/themes<br>- Can be applied to filter people to events<br>|Event<br>User<br>EventFragment<br>EventListAFragment|
 
-##User Types
-###User
+## User Types
+### User
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |- base class for users<br>- View events- <br>- Sign up for events<br>- Recives push notifications about events signed up for/watching<br>-Can view history of events attended/signed up for<br>- Manages tags<br>- manages user info<br>- Can scan QR codes to sign up|Event<br>LoginFragment<br>EventFragment<br>NotificationsFragment<br>Tag<br>ProfileFragment<br>CameraFragment|
