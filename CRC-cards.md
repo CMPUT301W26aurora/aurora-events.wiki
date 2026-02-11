@@ -1,4 +1,4 @@
-# The following page contains CRC cards for the app.
+The following page contains CRC cards for the app.
 
 ## Event Classes
 
