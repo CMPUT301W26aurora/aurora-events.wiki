@@ -43,8 +43,13 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Create a new Event|Event|
 |Modify an existing Event created by the Organizer|Event|
-|Delete an Event created by the Organizer|Event|
+|Delete an Event created by the Organizer|EventArrayAdapter|
 
 ### Admin
 | Responsibilities | Collaborators |
 |------------------|---------------|
+|Delete an event|EventArrayAdapter|
+|Delete an image from an event|Event|
+|Delete a profile|UserArrayAdapter|
+|Remove organizers|Organizer|
+|View notifications sent by organizers|NotifiationArrayAdapter|
