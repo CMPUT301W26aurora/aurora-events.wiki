@@ -52,4 +52,4 @@ The following page contains CRC cards for the app.
 |Delete an image from an event|Event|
 |Delete a profile|UserArrayAdapter|
 |Remove organizers|Organizer|
-|View notifications sent by organizers|NotifiationArrayAdapter|
+|View notifications sent by organizers|NotificationArrayAdapter|
