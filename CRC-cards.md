@@ -5,7 +5,10 @@ The following page contains CRC cards for the app.
 ### Event
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|- Stores the info for the event <br>- Contains a list of potential participants<br>- contains a list of the accepted/potential participants after selection|User<br>EventArrayAdapter<br>Organizer<br>CreateEventOFragment<br>EditEventOFragment<br>CreatedEventFragment<br>EventFragment|
+|Stores the info for the event|Organizer|
+|Contains a list of potential participants|User|
+|Contains a list of the accepted/potential participants after selection|User|
+
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -18,7 +21,9 @@ The following page contains CRC cards for the app.
 ### EventFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|- Displays events to user<br>- User can click on events to expand info<br>- Allows users to sign up for events|User<br>Event<br>EventArrayAdapter|
+|Displays events to user|User|
+|User can click on events to expand info|Event|
+|Allows users to sign up for events|EventArrayAdapter|
 
 ## User Types
 ### User
