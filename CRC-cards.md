@@ -25,6 +25,7 @@ The following page contains CRC cards for the app.
 |Displays events to user|User|
 |User can click on events to expand info|Event|
 |Allows users to sign up for events|EventArrayAdapter|
+|Can Sort by tags and time|Event|
 
 ## User Types
 ### User
