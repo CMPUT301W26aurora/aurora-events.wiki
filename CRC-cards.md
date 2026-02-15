@@ -12,7 +12,7 @@ The following page contains CRC cards for the app.
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|-Adapts Event objects into listView items from array |Event<br>EventFragment<br>EventListAFragment<br>HistoryFragment<br>CreatedEventFragment|
+|Adapts Event objects into listView items from array |Event<br>EventFragment<br>EventListAFragment<br>HistoryFragment<br>CreatedEventFragment|
 ### Tag
 | Responsibilities | Collaborators |
 |------------------|---------------|
