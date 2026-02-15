@@ -61,8 +61,8 @@ The following page contains CRC cards for the app.
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Takes users and adapts into listview items from Array|User<br>ProfileListAFragment<br>UserSignedFragment<br>CancelledFragment
-<br>AttendingFragment|
+|Takes users and adapts into listview items from Array|User<br>ProfileListAFragment<br>UserSignedFragment<br>CancelledFragment<br>AttendingFragment|
+
 
 ## Firestore Classes
 
