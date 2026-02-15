@@ -87,3 +87,24 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Connects to the firebase database|EventDb|
 
+## User Ui Fragments
+
+### LoginFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows users of all types to sign in|User<br>Admin<br>Organizer|
+|Allows new users to sign up|User<br>UserDb|
+
+### CameraFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows users to open their camera to scan qr codes that allow them to sign up for events|User<br>Event|
+
+### NotificationFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event|
+|Displays notifications from the system||
+
+
+
