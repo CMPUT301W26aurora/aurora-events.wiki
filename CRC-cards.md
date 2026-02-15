@@ -58,7 +58,7 @@ The following page contains CRC cards for the app.
 |Remove organizers|Organizer|
 |View notifications sent by organizers|NotificationArrayAdapter|
 
-##Firestore Classes
+## Firestore Classes
 
 ### UserDb
 | Responsibilities | Collaborators |
