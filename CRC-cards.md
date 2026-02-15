@@ -103,8 +103,8 @@ The following page contains CRC cards for the app.
 ### NotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event|
-|Displays notifications from the system||
+|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
+|Displays notifications from the system|Admin<br>NotificationArrayAdapter|
 
 
 
