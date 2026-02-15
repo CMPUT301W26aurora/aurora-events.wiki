@@ -7,12 +7,13 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Stores the info for the event|Organizer|
 |Contains a list of potential participants|User|
-|Contains a list of the accepted/potential participants after selection|User|
+|Contains a list of the participants that have been selected and accepted|User|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Adapts Event objects into listView items from array |Event<br>EventFragment<br>EventListAFragment<br>HistoryFragment<br>CreatedEventFragment|
+|Adapts Event objects into listView items from array |Event|
+
 ### Tag
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -27,15 +28,39 @@ The following page contains CRC cards for the app.
 |Allows users to sign up for events|EventArrayAdapter|
 |Can Sort by tags and time|Event|
 
+### EventHistoryArrayAdapter
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Stores the user who is associated with the history|User|
+|Store the events and the dates the user has signed up for|Event|
+
+## Notifications
+### Notification
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Stores and displays the message||
+|Stores the Organizer who sent the notification (if any)|Organizer|
+|Stores the date of when the message was sent||
+|Stores which event the notification is associated with|Event|
+
+### NotificationArrayAdapter
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Stores the user who is associated with the history|User|
+|Displays listView of notifications|Notification|
+
 ## User Types
 ### User
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Base class for users||
 |View events|Event|
-|Sign up for events|LoginFragment|
-|Recives push notifications about events signed up for/watching|EventFragment|
-|Can view history of events attended/signed up for|NotificationsFragment|
+|Sign up for events|Event|
+|Receive notifications about events signed up for/watching|EventFragment|
+|Can view history of events attended/signed up for|EventHistoryFragment|
+|Can view history of notifications received|NotificationArrayAdapter|
+|Automatically record the event the user signed up for|EventHistoryArrayAdapter|
+|Automatically record the notification the user received|NotificationArrayAdapter|
 |Manages tags|Tag|
 |Manages user info|ProfileFragment|
 |Can scan QR codes to sign up|CameraFragment|
@@ -43,14 +68,14 @@ The following page contains CRC cards for the app.
 ### Organizer
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Create a new Event|Event<br>EventArrayAdapter|
+|Create a new Event|EventArrayAdapter|
 |Modify an existing Event (such as event information) created by the Organizer|Event|
 |Delete an Event created by the Organizer|EventArrayAdapter|
-|Can cancel entrants|User<br>Event|
+|View Events created by the Organizer|EventArrayAdapter|
+|Cancel entrants|User<br>Event|
 |Send notifications to selected entrants|User|
 |Send notifications to waiting entrants|User|
 |Send notifications to cancelled entrants|User|
-
 
 ### Admin
 | Responsibilities | Collaborators |
@@ -64,7 +89,7 @@ The following page contains CRC cards for the app.
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Takes users and adapts into listview items from Array|User<br>ProfileListAFragment<br>UserSignedFragment<br>CancelledFragment<br>AttendingFragment|
+|Listview of Array of users|User<br>UserSignedFragment<br>CancelledFragment<br>AttendingFragment|
 
 
 ## Firestore Classes
@@ -80,7 +105,7 @@ The following page contains CRC cards for the app.
 ### EventDb
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Adds new events into database, stores info of the event and particpants|Event|
+|Adds new events into database, stores info of the event and participants|Event|
 |Updates values of events|Event<br>Organizer|
 |Reads values in data base||
 |Deletes Events from database||
@@ -90,13 +115,13 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Connects to the firebase database|UserDb|
 
-
 ### EventDbConnector
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Connects to the firebase database|EventDb|
 
-## User Ui Fragments
+
+## User UI Fragments
 
 ### LoginFragment
 | Responsibilities | Collaborators |
@@ -115,10 +140,10 @@ The following page contains CRC cards for the app.
 |Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
 |Displays notifications from the system|Admin<br>NotificationArrayAdapter|
 
-### HistoryFragment
+### EventHistoryFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Takes information of attended events by the user and displays them|User<br>EventArrayAdapter|
+|Displays of the event the user has previously signed up for|User<br>EventHistoryArrayAdapter|
 |Can filter with tags|Tag|
 
 ### ProfileFragment
