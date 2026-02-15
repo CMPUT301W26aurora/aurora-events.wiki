@@ -16,7 +16,8 @@ The following page contains CRC cards for the app.
 ### Tag
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|- Tags that denote the type of event/themes<br>- Can be applied to filter people to events<br>|Event<br>User<br>EventFragment<br>EventListAFragment|
+|Tags that denote the type of event/themes||
+|Can be applied to filter people to events|Event<br>User<br>EventFragment<br>EventListAFragment|
 
 ### EventFragment
 | Responsibilities | Collaborators |
