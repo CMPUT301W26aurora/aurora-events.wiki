@@ -45,9 +45,11 @@ The following page contains CRC cards for the app.
 |Create a new Event|Event<br>EventArrayAdapter|
 |Modify an existing Event (such as event information) created by the Organizer|Event|
 |Delete an Event created by the Organizer|EventArrayAdapter|
+|Can cancel entrants|User|
 |Send notifications to selected entrants|User|
 |Send notifications to waiting entrants|User|
 |Send notifications to cancelled entrants|User|
+
 
 ### Admin
 | Responsibilities | Collaborators |
