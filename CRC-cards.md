@@ -98,13 +98,30 @@ The following page contains CRC cards for the app.
 ### CameraFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Allows users to open their camera to scan qr codes that allow them to sign up for events|User<br>Event|
+|Allows users to open their camera to scan qr codes that allow them to view event info|User<br>Event|
 
 ### NotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
 |Displays notifications from the system|Admin<br>NotificationArrayAdapter|
+
+### HistoryFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Takes information of attended events by the user and displays them|User<br>EventArrayAdapter|
+|Can filter with tags|Tag|
+
+### ProfileFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays User info|User|
+|Manage User info|User|
+|Sets Tags|Tag|
+|Delete Profile|UserDb|
+
+
+
 
 
 
