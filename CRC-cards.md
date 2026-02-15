@@ -58,6 +58,11 @@ The following page contains CRC cards for the app.
 |Remove organizers|Organizer|
 |View notifications sent by organizers|NotificationArrayAdapter|
 
+### UserArrayAdapter
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Takes users and adapts into listview items from Array|User<br>ProfileListAFragment<br>UserSignedFragment|
+
 ## Firestore Classes
 
 ### UserDb
