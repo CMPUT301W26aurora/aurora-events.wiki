@@ -57,3 +57,33 @@ The following page contains CRC cards for the app.
 |Delete a profile|UserArrayAdapter|
 |Remove organizers|Organizer|
 |View notifications sent by organizers|NotificationArrayAdapter|
+
+##Firestore Classes
+
+### UserDb
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Adds new users into database, specifies their level of access, IE entrant, admin, or organizer |loginFragment<br>User|
+|Updates values of users in the database|User|
+|Reads values in data base||
+|Deletes users from database||
+
+### EventDb
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Adds new events into database, stores info of the event and particpants|Event|
+|Updates values of events|Event<br>Organizer|
+|Reads values in data base||
+|Deletes Events from database||
+
+### UserDbConnector
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Connects to the firebase database|UserDb|
+
+
+### EventDbConnector
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Connects to the firebase database|EventDb|
+
