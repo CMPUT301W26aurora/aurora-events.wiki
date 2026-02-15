@@ -58,7 +58,7 @@ The following page contains CRC cards for the app.
 |Sign up for events|Event|
 |Receive notifications about events signed up for/watching|EventFragment|
 |Can view history of events attended/signed up for|EventHistoryFragment|
-|Can view history of notifications received|NotificationArrayAdapter|
+|Can view history of notifications received|NotificationFragment|
 |Automatically record the event the user signed up for|EventHistoryArrayAdapter|
 |Automatically record the notification the user received|NotificationArrayAdapter|
 |Manages tags|Tag|
