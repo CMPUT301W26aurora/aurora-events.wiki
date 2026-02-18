@@ -162,7 +162,7 @@ The following page contains CRC cards for the app.
 |Button to open the notification screen|NotificationFragment|
 |button to open the history of events viewed|EventHistoryFragment|
 |Button to open the profile of a user|ProfileFragment|
-
+|Button to open the list of available events|EventFragment|
 ## Admin Classes
 
 ### AdminFragment
@@ -198,7 +198,7 @@ The following page contains CRC cards for the app.
 |Displays a list of event images|EventArrayAdapter|
 |Allows the admin to moderate|Event|
 
-## organizer classes
+## Organizer classes
 
 ### CreateEventFragment 
 | Responsibilities | Collaborators |
