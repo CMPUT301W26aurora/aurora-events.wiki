@@ -24,9 +24,18 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays events to user|User|
-|User can click on events to expand info|Event|
+|User can click on events to expand info|Event<br>InfoUEventFragment|
 |Allows users to sign up for events|EventArrayAdapter|
 |Can Sort by tags and time|Event|
+
+### InfoUEventFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays the info of an event|Event|
+|User can join waiting list|Event|
+|User can leave waiting list|Event|
+|User can accept/reject offer|Event|
+|User can report Event|Event<br>Admin|
 
 ### EventHistoryArrayAdapter
 | Responsibilities | Collaborators |
@@ -209,9 +218,9 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows an organizer to view their created events|Organizer<br>EventArrayAdapter|
-|Organizer can open an event to view its info|InfoEventFragment|
+|Organizer can open an event to view its info|InfoOEventFragment|
 
-### InfoEventFragment 
+### InfoOEventFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |View the information of an organizer's created events|Event|
