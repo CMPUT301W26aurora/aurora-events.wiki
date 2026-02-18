@@ -154,8 +154,75 @@ The following page contains CRC cards for the app.
 |Sets Tags|Tag|
 |Delete Profile|UserDb|
 
+### MainFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|The home screen for the user||
+|Button to open camera to scan QR codes|CameraFragment|
+|Button to open the notification screen|NotificationFragment|
+|button to open the history of events viewed|EventHistoryFragment|
+|Button to open the profile of a user|ProfileFragment|
 
+## Admin Classes
 
+### AdminFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows an admin user to use their additional functionality||
+|Button to open a list of events|EventListAFragment|
+|Button to open a list of users|ProfileListAFragment|
+|Button to open a list of organizers|OrganizerListAFragment|
+|Button to open a list of Images|ImageListAFragment|
 
+### EventListAFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a list of events|EventArrayAdapter|
+|Allows the admin to moderate|Event|
+
+### OrganizerListAFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a list of organizers|UserArrayAdapter|
+|Allows the admin to moderate|Organizer|
+
+### ProfileListAFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a list of all users|UserArrayAdapter|
+|Allows the admin to moderate|User|
+
+### ImageListAFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a list of event images|EventArrayAdapter|
+|Allows the admin to moderate|Event|
+
+## organizer classes
+
+### CreateEventFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows an organizer to create an event|Event|
+
+### CreatedEventFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows an organizer to view their created events|Organizer<br>EventArrayAdapter|
+|Organizer can open an event to view its info|InfoEventFragment|
+
+### InfoEventFragment 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|View the information of an organizer's created events|Event|
+|Edit the information of an event|Event|
+|Allows the organizer to send notifications to users associated with the event|Notification<br>user|
+|Allows the organizer to open up applicant info|SignedFragment|
+
+### SignedFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a list of users who have signed up for the event|UserArrayAdapter<br>Event|
+|Organizer can sort by cancelled, waiting, and selected participants|UserArrayAdapter<br>Event|
 
 
