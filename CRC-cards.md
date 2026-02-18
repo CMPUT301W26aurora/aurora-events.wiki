@@ -6,8 +6,8 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the info for the event|Organizer|
-|Contains a list of potential participants|User|
-|Contains a list of the participants that have been selected and accepted|User|
+|Contains a lists of potential participants|User|
+|Lists consist of selected, waiting, and cancelled users|User|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
