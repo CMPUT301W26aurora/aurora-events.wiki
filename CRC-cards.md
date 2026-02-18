@@ -37,12 +37,6 @@ The following page contains CRC cards for the app.
 |User can accept/reject offer|Event|
 |User can report Event|Event<br>Admin|
 
-### EventHistoryArrayAdapter
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Stores the user who is associated with the history|User|
-|Store the events and the dates the user has signed up for|Event|
-
 ## Notifications
 ### Notification
 | Responsibilities | Collaborators |
@@ -68,7 +62,7 @@ The following page contains CRC cards for the app.
 |Receive notifications about events signed up for/watching|EventFragment|
 |Can view history of events attended/signed up for|EventHistoryFragment|
 |Can view history of notifications received|NotificationFragment|
-|Automatically record the event the user signed up for|EventHistoryArrayAdapter|
+|Automatically record the event the user signed up for|Event|
 |Automatically record the notification the user received|NotificationArrayAdapter|
 |Manages tags|Tag|
 |Manages user info|ProfileFragment|
@@ -152,7 +146,7 @@ The following page contains CRC cards for the app.
 ### EventHistoryFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays of the event the user has previously signed up for|User<br>EventHistoryArrayAdapter|
+|Displays of the event the user has previously signed up for|User|
 |Can filter with tags|Tag|
 
 ### ProfileFragment
