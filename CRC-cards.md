@@ -20,23 +20,6 @@ The following page contains CRC cards for the app.
 |Tags that denote the type of event/themes||
 |Can be applied to filter people to events|Event<br>User<br>EventFragment<br>EventListAFragment|
 
-### EventFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays events to user|User|
-|User can click on events to expand info|Event<br>InfoUEventFragment|
-|Allows users to sign up for events|EventArrayAdapter|
-|Can Sort by tags and time|Event|
-
-### InfoUEventFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays the info of an event|Event|
-|User can join waiting list|Event|
-|User can leave waiting list|Event|
-|User can accept/reject offer|Event|
-|User can report Event|Event<br>Admin|
-
 ## Notifications
 ### Notification
 | Responsibilities | Collaborators |
@@ -126,11 +109,22 @@ The following page contains CRC cards for the app.
 
 ## User UI Fragments
 
-### LoginFragment
+### MainActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows users of all types to sign in|User<br>Admin<br>Organizer|
 |Allows new users to sign up|User<br>UserDb|
+|Once signed in, sends users to EventFragment|EventFragment|
+
+### InfoUEventFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays the info of an event|Event|
+|User can join waiting list|Event|
+|User can leave waiting list|Event|
+|User can accept/reject offer|Event|
+|User can report Event|Event<br>Admin|
+
 
 ### CameraFragment
 | Responsibilities | Collaborators |
@@ -143,12 +137,6 @@ The following page contains CRC cards for the app.
 |Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
 |Displays notifications from the system|Admin<br>NotificationArrayAdapter|
 
-### EventHistoryFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays of the event the user has previously signed up for|User|
-|Can filter with tags|Tag|
-
 ### ProfileFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -157,15 +145,15 @@ The following page contains CRC cards for the app.
 |Sets Tags|Tag|
 |Delete Profile|UserDb|
 
-### MainFragment
+### EventFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|The home screen for the user||
-|Button to open camera to scan QR codes|CameraFragment|
-|Button to open the notification screen|NotificationFragment|
-|button to open the history of events viewed|EventHistoryFragment|
-|Button to open the profile of a user|ProfileFragment|
-|Button to open the list of available events|EventFragment|
+|First screen on login|MainActivity|
+|Lists the available events|Event<br>EventArrayAdapter|
+|Users can sort events by tag|Tag|
+|Users have option to change list to their attended event History|User<br>EventArrayAdapter<br>|
+|If you are a organizer, you can sort by your created events|Organizer|
+|Bar on bottom to navigate to other screens||
 ## Admin Classes
 
 ### AdminFragment
@@ -207,12 +195,6 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows an organizer to create an event|Event|
-
-### CreatedEventFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Allows an organizer to view their created events|Organizer<br>EventArrayAdapter|
-|Organizer can open an event to view its info|InfoOEventFragment|
 
 ### InfoOEventFragment 
 | Responsibilities | Collaborators |
