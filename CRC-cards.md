@@ -8,6 +8,7 @@ The following page contains CRC cards for the app.
 |Stores the info for the event|Organizer|
 |Contains a lists of potential participants|User|
 |Lists consist of selected, waiting, and cancelled users|User|
+|Can store a QR code than redirects to a given event|CameraFragement|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
@@ -144,6 +145,7 @@ The following page contains CRC cards for the app.
 |Manage User info|User|
 |Sets Tags|Tag|
 |Delete Profile|UserDb|
+|Contains an admin toggle which for select users, changes the bar on the bottom to contain admin features|Admin|
 
 ### EventFragment
 | Responsibilities | Collaborators |
@@ -156,38 +158,33 @@ The following page contains CRC cards for the app.
 |Bar on bottom to navigate to other screens||
 ## Admin Classes
 
-### AdminFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Allows an admin user to use their additional functionality||
-|Button to open a list of events|EventListAFragment|
-|Button to open a list of users|ProfileListAFragment|
-|Button to open a list of organizers|OrganizerListAFragment|
-|Button to open a list of Images|ImageListAFragment|
-
 ### EventListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays a list of events|EventArrayAdapter|
 |Allows the admin to moderate|Event|
+|Bar on bottom to access other admin fragments and profile||
 
 ### OrganizerListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays a list of organizers|UserArrayAdapter|
 |Allows the admin to moderate|Organizer|
+|Bar on bottom to access other admin fragments and profile||
 
 ### ProfileListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays a list of all users|UserArrayAdapter|
 |Allows the admin to moderate|User|
+|Bar on bottom to access other admin fragments and profile||
 
 ### ImageListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays a list of event images|EventArrayAdapter|
 |Allows the admin to moderate|Event|
+|Bar on bottom to access other admin fragments and profile||
 
 ## Organizer classes
 
@@ -203,6 +200,8 @@ The following page contains CRC cards for the app.
 |Edit the information of an event|Event|
 |Allows the organizer to send notifications to users associated with the event|Notification<br>user|
 |Allows the organizer to open up applicant info|SignedFragment|
+|Allows organizers to draw participants|Event|
+|Allows organizers to make QR codes|Event|
 
 ### SignedFragment
 | Responsibilities | Collaborators |
