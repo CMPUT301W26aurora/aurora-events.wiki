@@ -131,12 +131,14 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows users to open their camera to scan qr codes that allow them to view event info|User<br>Event|
+|Button to return to previous screen||
 
 ### NotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
 |Displays notifications from the system|Admin<br>NotificationArrayAdapter|
+|Bar on bottom to navigate to other screens||
 
 ### ProfileFragment
 | Responsibilities | Collaborators |
@@ -146,6 +148,7 @@ The following page contains CRC cards for the app.
 |Sets Tags|Tag|
 |Delete Profile|UserDb|
 |Contains an admin toggle which for select users, changes the bar on the bottom to contain admin features|Admin|
+|Button to return to previous screen||
 
 ### EventFragment
 | Responsibilities | Collaborators |
