@@ -52,6 +52,7 @@ The following page contains CRC cards for the app.
 |Manages tags|Tag|
 |Manages user info|ProfileFragment|
 |Can scan QR codes to sign up|CameraFragment|
+|Stores the users geolocation data||
 
 ### Organizer
 | Responsibilities | Collaborators |
@@ -212,5 +213,11 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Displays a list of users who have signed up for the event|UserArrayAdapter<br>Event|
 |Organizer can sort by cancelled, waiting, and selected participants|UserArrayAdapter<br>Event|
+|A button to open a map of Entrants|MapFragment|
+### MapFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|A map of entrants applied to an event|User <br>Event|
+|A button to go back to the previous screen|SignedFragment|
 
 
