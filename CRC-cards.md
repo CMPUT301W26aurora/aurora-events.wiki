@@ -84,7 +84,7 @@ The following page contains CRC cards for the app.
 ### UserDb
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Adds new users into database, specifies their level of access, IE entrant, admin, or organizer |MainAcitivty<br>User|
+|Adds new users into database, specifies their level of access, IE entrant, admin, or organizer |MainActivity<br>User|
 |Updates values of users in the database|User|
 |Reads values in data base||
 |Deletes users from database||
