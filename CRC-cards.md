@@ -217,7 +217,7 @@ The following page contains CRC cards for the app.
 ### MapFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|A map of entrants applied to an event|User <br>Event|
+|A map of entrants for a given event|User <br>Event|
 |A button to go back to the previous screen|SignedFragment|
 
 
