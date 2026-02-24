@@ -9,7 +9,7 @@ The following page contains CRC cards for the app.
 |Contains a lists of potential participants |User|
 |Lists consist of selected, waiting, and cancelled users |User|
 |Can store a QR code than redirects to a given event |CameraFragment|
-|Can take the users geolocation and only allows them to enter if within a certain range of the event|User|
+|Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
