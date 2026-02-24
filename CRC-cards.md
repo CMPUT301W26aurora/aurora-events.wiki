@@ -5,10 +5,10 @@ The following page contains CRC cards for the app.
 ### Event
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Stores the info for the event|Organizer|
-|Contains a lists of potential participants|User|
-|Lists consist of selected, waiting, and cancelled users|User|
-|Can store a QR code than redirects to a given event|CameraFragement|
+|Stores the info for the event |Organizer|
+|Contains a lists of potential participants |User|
+|Lists consist of selected, waiting, and cancelled users |User|
+|Can store a QR code than redirects to a given event |CameraFragment|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
@@ -44,7 +44,7 @@ The following page contains CRC cards for the app.
 |View events|Event|
 |Sign up for events|Event|
 |Receive notifications about events signed up for/watching|EventFragment|
-|Can view history of events attended/signed up for|EventHistoryFragment|
+|Can view history of events attended/signed up for|EventFragment|
 |Can view history of notifications received|NotificationFragment|
 |Automatically record the event the user signed up for|Event|
 |Automatically record the notification the user received|NotificationArrayAdapter|
@@ -76,7 +76,7 @@ The following page contains CRC cards for the app.
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Listview of Array of users|User<br>UserSignedFragment<br>CancelledFragment<br>AttendingFragment|
+|Listview of Array of users|User<br>SignedFragment|
 
 
 ## Firestore Classes
@@ -84,7 +84,7 @@ The following page contains CRC cards for the app.
 ### UserDb
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Adds new users into database, specifies their level of access, IE entrant, admin, or organizer |loginFragment<br>User|
+|Adds new users into database, specifies their level of access, IE entrant, admin, or organizer |MainAcitivty<br>User|
 |Updates values of users in the database|User|
 |Reads values in data base||
 |Deletes users from database||
