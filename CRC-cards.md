@@ -7,9 +7,10 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Stores the info for the event |Organizer|
 |Contains a lists of potential participants |User|
-|Lists consist of selected, waiting, and cancelled users |User|
+|Lists consist of attending, selected, waiting, and cancelled users |User|
 |Can store a QR code than redirects to a given event |CameraFragment|
 |Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
+|Can export attendees as a csv|User|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
@@ -214,6 +215,7 @@ The following page contains CRC cards for the app.
 |Displays a list of users who have signed up for the event|UserArrayAdapter<br>Event|
 |Organizer can sort by cancelled, waiting, and selected participants|UserArrayAdapter<br>Event|
 |A button to open a map of Entrants|MapFragment|
+|Button to export attendees as a csv|Event|
 ### MapFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
