@@ -27,11 +27,11 @@ The following page contains CRC cards for the app.
 ### Notification
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Stores and displays the message||
 |Stores the Event that was responsible for sending the notification|Event|
 |Stores the Organizer who sent the notification (if any)|Organizer|
-|Stores the date of when the message was sent||
 |Stores which event the notification is associated with|Event|
+|Stores and displays the message||
+|Stores the date of when the message was sent||
 
 ### NotificationArrayAdapter
 | Responsibilities | Collaborators |
@@ -43,7 +43,6 @@ The following page contains CRC cards for the app.
 ### User
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Base class for users||
 |View events|Event|
 |Sign up for events|Event|
 |Receive notifications about events signed up for/watching|EventFragment|
