@@ -6,11 +6,11 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the info for the event |Organizer|
-|Contains a lists of potential participants |User|
-|Lists consist of attending, selected, waiting, and cancelled users |User|
+|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User|
+|Randomly selects users from the waiting list|User|
+|Sends notification to users whose status were changed|Notification<br>User|
 |Can store a QR code than redirects to a given event |CameraFragment|
 |Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
-|Can export attendees as a csv|User|
 
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
@@ -20,14 +20,15 @@ The following page contains CRC cards for the app.
 ### Tag
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Tags that denote the type of event/themes||
 |Can be applied to filter people to events|Event<br>User<br>EventFragment<br>EventListAFragment|
+|Tags that denote the type of event/themes||
 
 ## Notifications
 ### Notification
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores and displays the message||
+|Stores the Event that was responsible for sending the notification|Event|
 |Stores the Organizer who sent the notification (if any)|Organizer|
 |Stores the date of when the message was sent||
 |Stores which event the notification is associated with|Event|
@@ -58,11 +59,11 @@ The following page contains CRC cards for the app.
 ### Organizer
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Create a new Event|EventArrayAdapter|
+|Create a new Event|Event<br>EventDb|
 |Modify an existing Event (such as event information) created by the Organizer|Event|
-|Delete an Event created by the Organizer|EventArrayAdapter|
+|Delete an Event created by the Organizer|Event<br>EventDb|
 |View Events created by the Organizer|EventArrayAdapter|
-|Cancel entrants|User<br>Event|
+|Remove entrants|User<br>Event|
 |Send notifications to selected entrants|User|
 |Send notifications to waiting entrants|User|
 |Send notifications to cancelled entrants|User|
@@ -70,16 +71,16 @@ The following page contains CRC cards for the app.
 ### Admin
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Delete an event|EventArrayAdapter|
+|Delete an event|Event<br>EventDb|
 |Delete an image from an event|Event|
-|Delete a profile|UserArrayAdapter|
-|Remove organizers|Organizer|
+|Delete a profile|User<br>UserDb|
+|Remove organizers|Organizer<br>UserDb|
 |View notifications sent by organizers|NotificationArrayAdapter|
 
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Listview of Array of users|User<br>SignedFragment|
+|Listview of Array of users|User<br>SignedFragment<br>OrganizerListAFragment<br>ProfileListAFragment|
 
 
 ## Firestore Classes
@@ -216,6 +217,7 @@ The following page contains CRC cards for the app.
 |Organizer can sort by cancelled, waiting, and selected participants|UserArrayAdapter<br>Event|
 |A button to open a map of Entrants|MapFragment|
 |Button to export attendees as a csv|Event|
+
 ### MapFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
