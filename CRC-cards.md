@@ -6,8 +6,8 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the info for the event |Organizer|
-|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User|
-|Randomly selects users from the waiting list|User|
+|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>UserDb|
+|Randomly selects users from the waiting list|User<br>UserDb|
 |Sends notification to users whose status were changed|Notification<br>User|
 |Can store a QR code than redirects to a given event |CameraFragment|
 |Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
