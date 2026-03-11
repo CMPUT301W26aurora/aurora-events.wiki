@@ -6,22 +6,28 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the info for the event |Organizer|
-|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>UserDb|
-|Randomly selects users from the waiting list|User<br>UserDb|
+|Stores all users that have at some point registered to this event|RegistrationList|
+|Randomly selects users from the waiting list|RegistrationList<br>User<br>UserDb|
 |Sends notification to users whose status were changed|Notification<br>User|
 |Can store a QR code than redirects to a given event |CameraFragment|
 |Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
 
-### EventArrayAdapter
+### RegistrationList
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Adapts Event objects into listView items from array |Event|
+|Stores the event that this object is associated with|Event|
+|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>UserDb|
 
 ### Tag
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Can be applied to filter people to events|Event<br>User<br>EventFragment<br>EventListAFragment|
 |Tags that denote the type of event/themes||
+
+### EventArrayAdapter
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Adapts Event objects into listView items from array |Event|
 
 ## Notifications
 ### Notification
