@@ -156,8 +156,8 @@ The following page contains CRC cards for the app.
 ### NotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter<br>NotificationDb|
-|Displays notifications from the system|Admin<br>NotificationArrayAdapter<br>NotificationDb|
+|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
+|Displays notifications from the system|Admin<br>NotificationArrayAdapter|
 |Bar on bottom to navigate to other screens||
 
 ### ProfileFragment
