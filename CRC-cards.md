@@ -43,7 +43,6 @@ The following page contains CRC cards for the app.
 ### NotificationArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Stores the user who is associated with the history|User|
 |Displays listView of notifications|Notification|
 
 ## User Types
@@ -56,7 +55,7 @@ The following page contains CRC cards for the app.
 |Can view history of events attended/signed up for|EventFragment|
 |Can view history of notifications received|NotificationFragment|
 |Automatically record the event the user signed up for|Event|
-|Automatically record the notification the user received|NotificationArrayAdapter|
+|Automatically record the notification the user received|NotificationDb|
 |Manages tags|Tag|
 |Manages user info|ProfileFragment|
 |Can scan QR codes to sign up|CameraFragment|
@@ -70,9 +69,9 @@ The following page contains CRC cards for the app.
 |Delete an Event created by the Organizer|Event<br>EventDb|
 |View Events created by the Organizer|EventArrayAdapter|
 |Remove entrants|User<br>Event|
-|Send notifications to selected entrants|User|
-|Send notifications to waiting entrants|User|
-|Send notifications to cancelled entrants|User|
+|Send notifications to selected entrants|User<br>|
+|Send notifications to waiting entrants|User<br>|
+|Send notifications to cancelled entrants|User<br>|
 
 ### Admin
 | Responsibilities | Collaborators |
@@ -81,7 +80,7 @@ The following page contains CRC cards for the app.
 |Delete an image from an event|Event|
 |Delete a profile|User<br>UserDb|
 |Remove organizers|Organizer<br>UserDb|
-|View notifications sent by organizers|NotificationArrayAdapter|
+|View notifications sent by organizers|NotificationArrayAdapter<br>NotificationDb|
 
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
@@ -157,8 +156,8 @@ The following page contains CRC cards for the app.
 ### NotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
-|Displays notifications from the system|Admin<br>NotificationArrayAdapter|
+|Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter<br>NotificationDb|
+|Displays notifications from the system|Admin<br>NotificationArrayAdapter<br>NotificationDb|
 |Bar on bottom to navigate to other screens||
 
 ### ProfileFragment
