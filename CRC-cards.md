@@ -80,7 +80,7 @@ The following page contains CRC cards for the app.
 |Delete an image from an event|Event|
 |Delete a profile|User<br>UserDb|
 |Remove organizers|Organizer<br>UserDb|
-|View notifications sent by organizers|NotificationArrayAdapter<br>NotificationDb|
+|View notifications sent by organizers|NotificationArrayAdapter|
 
 ### UserArrayAdapter
 | Responsibilities | Collaborators |
@@ -158,6 +158,7 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Displays notifications from tracked/applied for events|User<br>Organizer<br>Event<br>NotificationArrayAdapter|
 |Displays notifications from the system|Admin<br>NotificationArrayAdapter|
+|Pulls information from database|NotificationDb|
 |Bar on bottom to navigate to other screens||
 
 ### ProfileFragment
