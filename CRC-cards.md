@@ -117,6 +117,18 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Connects to the firebase database|EventDb|
 
+### NotificationDb
+| Responsibilities | Collaborators|
+
+|------------------|---------------|
+|Adds a new notification into the database|Notification|
+|Read values from database||
+|Delete from database||
+
+### NotificationDbConnector
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Connects to the firebase database|NotificationDb|
 
 ## User UI Fragments
 
