@@ -36,6 +36,7 @@ The following page contains CRC cards for the app.
 |Stores the Event that was responsible for sending the notification|Event|
 |Stores the Organizer who sent the notification (if any)|Organizer|
 |Stores the event the notification is associated with|Event|
+|Sends notifications to push notifications|FirebaseMessagingService|
 |Stores and displays the message||
 |Stores the date of when the message was sent||
 
