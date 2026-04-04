@@ -7,7 +7,6 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Stores the info for the event |Organizer|
 |Stores all users that have at some point registered to this event|RegistrationList|
-|Randomly selects users from the waiting list|RegistrationList<br>User<br>UserDb|
 |Sends notification to users whose status were changed|Notification<br>User|
 |Can store a QR code than redirects to a given event |CameraFragment|
 |Can take the users geolocation data and only allows them to enter if within a certain range of the event |User|
@@ -17,6 +16,7 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Stores the event that this object is associated with|Event|
 |Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>UserDb|
+|Randomly selects users from the waiting list of this event|Event<br>User<br>UserDb|
 
 ### Tag
 | Responsibilities | Collaborators |
@@ -87,6 +87,14 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Listview of Array of users|User<br>SignedFragment<br>OrganizerListAFragment<br>ProfileListAFragment|
 
+## Comments
+### Comment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows users to make a comment|CommentDb|
+|Stores the User's device ID that made this comment|User|
+|Stores the Event's ID that the comment is on|Event|
+|Stores the comment itself as well as its timestamp||
 
 ## Firestore Classes
 
@@ -128,14 +136,23 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Connects to the firebase database|NotificationDb|
 
+### CommentDB
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Adds new comments into the database|Comment|
+
 ## User UI Fragments
 
 ### MainActivity
 | Responsibilities | Collaborators |
 |------------------|---------------|
+|Once signed in, sends users to EventFragment|EventFragment|
+
+### LoginFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
 |Allows users of all types to sign in|User<br>Admin<br>Organizer|
 |Allows new users to sign up|User<br>UserDb|
-|Once signed in, sends users to EventFragment|EventFragment|
 
 ### InfoUEventFragment
 | Responsibilities | Collaborators |
@@ -145,7 +162,6 @@ The following page contains CRC cards for the app.
 |User can leave waiting list|Event|
 |User can accept/reject offer|Event|
 |User can report Event|Event<br>Admin|
-
 
 ### CameraFragment
 | Responsibilities | Collaborators |
@@ -180,8 +196,8 @@ The following page contains CRC cards for the app.
 |Users have option to change list to their attended event History|User<br>EventArrayAdapter<br>|
 |If you are a organizer, you can sort by your created events|Organizer|
 |Bar on bottom to navigate to other screens||
-## Admin Classes
 
+## Admin Classes
 ### EventListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -210,9 +226,9 @@ The following page contains CRC cards for the app.
 |Allows the admin to moderate|Event|
 |Bar on bottom to access other admin fragments and profile||
 
-## Organizer classes
+## Organizer UI Fragments
 
-### CreateEventFragment 
+### EventCreationFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows an organizer to create an event|Event|
@@ -241,4 +257,65 @@ The following page contains CRC cards for the app.
 |A map of entrants for a given event|User <br>Event|
 |A button to go back to the previous screen|SignedFragment|
 
+### UserListFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays the list of all entrants with any status in an event|Event<br>RegistrationList<br>UserArrayAdapter|
 
+### LotteryInfoFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a popup that shows the information on how user selection works in an event|Event|
+
+### ReportFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows users to report an event|User<br>Event|
+
+### SendNotificationDialog
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Stores the event that is sending or is associated with the notification|Event|
+|Sends notifications to users in the registration list|RegistrationList<br>NotificationSender|
+
+### PermenantWarningFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|||
+
+### FilterUserPopUpDialog
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Filters entrants that were registered in the event by status|RegistrationList<br>Event|
+
+### RemoveUserPopUpDialog
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Cancels entrants that were registered in the event|RegistrationList<br>Event|
+
+## Admin UI Fragments
+
+### AdminCommentFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows Admin to view comments made by users|CommentDb|
+
+### AdminImageFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows Admin to view Images in events|EventDb|
+
+### AdminNotificationFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows Admin to view notifications sent to users by event or organizers|NotificationDB|
+
+### AdminOrganizerFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows Admin to view list of organizers|UserDb|
+
+### AdminProfileFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|||
