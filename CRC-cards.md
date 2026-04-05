@@ -15,8 +15,8 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the event that this object is associated with|Event|
-|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>EventDb|
-|Randomly selects users from the waiting list of this event|Event<br>User<br>EventDb|
+|Lists consist of attending, selected, invited, waiting, cancelled, declined, and removed users |User<br>EventDb|
+|Randomly selects users from the waiting list of this event|Event<br>User<br>EventDb<br>SelectedUser|
 
 ### Tag
 | Responsibilities | Collaborators |
