@@ -15,8 +15,8 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Stores the event that this object is associated with|Event|
-|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>UserDb|
-|Randomly selects users from the waiting list of this event|Event<br>User<br>UserDb|
+|Lists consist of attending, selected, waiting, cancelled, declined, and removed users |User<br>EventDb|
+|Randomly selects users from the waiting list of this event|Event<br>User<br>EventDb|
 
 ### Tag
 | Responsibilities | Collaborators |
@@ -69,6 +69,7 @@ The following page contains CRC cards for the app.
 |Delete an Event created by the Organizer|Event<br>EventDb|
 |View Events created by the Organizer|EventArrayAdapter|
 |Remove entrants|User<br>Event|
+|Can assign Co-organizers|User<br>Event<br>ManageCoOrganizerFragment|
 |Send notifications to selected entrants|User<br>|
 |Send notifications to waiting entrants|User<br>|
 |Send notifications to cancelled entrants|User<br>|
@@ -82,7 +83,7 @@ The following page contains CRC cards for the app.
 |Remove organizers|Organizer<br>UserDb|
 |View notifications sent by organizers|NotificationArrayAdapter|
 
-### UserArrayAdapter
+### UserAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Listview of Array of users|User<br>SignedFragment<br>OrganizerListAFragment<br>ProfileListAFragment|
