@@ -198,7 +198,16 @@ The following page contains CRC cards for the app.
 |If you are a organizer, you can sort by your created events|Organizer|
 |Bar on bottom to navigate to other screens||
 
-## Admin Classes
+### LotteryInfoFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Displays a popup that shows the information on how user selection works in an event|Event|
+
+### ReportFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Allows users to report an event|User<br>Event|
+
 ### EventListAFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -228,7 +237,6 @@ The following page contains CRC cards for the app.
 |Bar on bottom to access other admin fragments and profile||
 
 ## Organizer UI Fragments
-
 ### EventCreationFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -262,16 +270,6 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays the list of all entrants with any status in an event|Event<br>RegistrationList<br>UserArrayAdapter|
-
-### LotteryInfoFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a popup that shows the information on how user selection works in an event|Event|
-
-### ReportFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Allows users to report an event|User<br>Event|
 
 ### SendNotificationDialog
 | Responsibilities | Collaborators |
