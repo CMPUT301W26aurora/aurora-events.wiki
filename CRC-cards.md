@@ -109,16 +109,6 @@ The following page contains CRC cards for the app.
 |Reads values in data base||
 |Deletes Events from database||
 
-### UserDbConnector
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Connects to the firebase database|UserDb|
-
-### EventDbConnector
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Connects to the firebase database|EventDb|
-
 ### NotificationDb
 | Responsibilities |Collaborators|
 |------------------|--------------|
@@ -126,10 +116,6 @@ The following page contains CRC cards for the app.
 |Read values from database||
 |Delete from database||
 
-### NotificationDbConnector
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Connects to the firebase database|NotificationDb|
 
 ### NotificationSender
 | Responsibilities | Collaborators |
@@ -282,25 +268,6 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Displays a list of comments made by users for the Admin|CommentDb|
 |Allows Admin to delete comments|CommentDb|
-
-### AdminImageFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of Images in events for the Admin|EventDb|
-|Allows Admin to delete Images in the event|EventDb|
-|Bar on bottom to access other admin fragments and profile||
-
-### AdminNotificationFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of notifications sent to users by event or organizers for the Admin|NotificationDB|
-
-### AdminOrganizerFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of organizers|UserArrayAdapter|
-|Allows the admin to moderate|Organizer|
-|Bar on bottom to access other admin fragments and profile||
 
 ### AdminProfileFragment
 | Responsibilities | Collaborators |
