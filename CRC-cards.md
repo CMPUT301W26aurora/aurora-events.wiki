@@ -18,12 +18,6 @@ The following page contains CRC cards for the app.
 |Lists consist of attending, selected, invited, waiting, cancelled, declined, and removed users |User<br>EventDb|
 |Randomly selects users from the waiting list of this event|Event<br>User<br>EventDb<br>SelectedUser|
 
-### Tag
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Can be applied to filter people to events|Event<br>User<br>EventFragment<br>EventListAFragment|
-|Tags that denote the type of event/themes||
-
 ### EventArrayAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -253,7 +247,7 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Allows an organizer to create an event|Event|
 
-### InfoOEventFragment 
+### EventEditFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |View the information of an organizer's created events|Event|
@@ -294,7 +288,7 @@ The following page contains CRC cards for the app.
 ### PermenantWarningFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|||
+|Confirms if the user really wants to go through with the action||
 
 ### FilterUserPopUpDialog
 | Responsibilities | Collaborators |
