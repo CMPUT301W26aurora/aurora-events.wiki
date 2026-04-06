@@ -201,7 +201,9 @@ The following page contains CRC cards for the app.
 |Users can sort events by tag|Tag|
 |Users have option to change list to their attended event History|User<br>EventArrayAdapter<br>|
 |If you are a organizer, you can sort by your created events|Organizer|
+|If Admin, allows the admin to moderate|Event|
 |Bar on bottom to navigate to other screens||
+|If Admin, Bar on bottom to access other admin fragments and profile||
 
 ### LotteryInfoFragment
 | Responsibilities | Collaborators |
@@ -212,13 +214,6 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows users to report an event|User<br>Event|
-
-### EventListAFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of events|EventArrayAdapter|
-|Allows the admin to moderate|Event|
-|Bar on bottom to access other admin fragments and profile||
 
 ### OrganizerListAFragment 
 | Responsibilities | Collaborators |
@@ -265,12 +260,6 @@ The following page contains CRC cards for the app.
 |A button to open a map of Entrants|MapFragment|
 |Button to export attendees as a csv|Event|
 
-### MapFragment
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|A map of entrants for a given event|User <br>Event|
-|A button to go back to the previous screen|SignedFragment|
-
 ### OrganizerUserListFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -278,6 +267,12 @@ The following page contains CRC cards for the app.
 |Organizer can cancel entrants with a popup window to confirm it|UserDb<br>RemoveUserPopUpDialog|
 |Organizer can filter users by status by showing a popup window|FilterUserPopUpDialog|
 |Organizer can view a heat map of users that signed up in their event||
+
+### MapFragment
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|A map of entrants for a given event|User <br>Event|
+|A button to go back to the previous screen|SignedFragment|
 
 ### SendNotificationDialog
 | Responsibilities | Collaborators |
