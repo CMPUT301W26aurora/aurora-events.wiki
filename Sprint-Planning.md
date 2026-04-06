@@ -1,5 +1,13 @@
 ## Sprint Summary
 
+### Project Week 6 (Feb 9)
+- **joshrterry:** assigned backlog
+- **uofaGHacc:** assigned CRC cards
+- **arronroasa:** assigned UI design
+- **sross334:** assigned CRC cards
+- **alina432-cloud:** assigned backlog
+- **jstrandl:** assigned UI design
+
 ### Project Week 8 (Feb 23)
 - **joshrterry:** assigned DB setup for Users and Events
 - **uofaGHacc:** assigned US 02.05.02, US 02.02.01, US 02.01.04, US 02.01.01
@@ -49,12 +57,5 @@
 - **sross334:** closed US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04, US 02.02.01, US 03.07.01, US 03.05.01, US 03.02.01, US 02.09.01
 - **jstrandl:** closed US 02.03.01, US 02.01.02, US 02.01.03, US 01.05.07
 - **uofaGHacc:** closed US 02.06.04, US 03.07.01, US 03.05.01, US 03.02.01
-- **arronroasa:** closed US 02.04.01, US 02.04.02, US 02.02.02, US 01.01.04
-
----
-
-### ⚠️ Open Issues
-- US 01.02.03 — **arronroasa**
-- US 01.01.06 — **alina432-cloud**
-- US 03.03.01 — **alina432-cloud**
-- US 03.06.01 — **alina432-cloud**
+- **arronroasa:** closed US 02.04.01, US 02.04.02, US 02.02.02, US 01.01.04, US 01.02.03
+- **alina432-cloud:** closed US 01.01.06, 03.03.01, 03.06.01
