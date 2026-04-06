@@ -80,7 +80,7 @@ The following page contains CRC cards for the app.
 ### UserAdapter
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Listview of Array of users|User<br>SignedFragment<br>OrganizerListAFragment<br>ProfileListAFragment|
+|Listview of Array of users|User<br>SignedFragment<br>OrganizerUserListFragment<br>ProfileListFragment<br>AdminOrganizerFragment<br>AdminProfileFragment|
 
 ## Comments
 ### Comment
@@ -186,10 +186,11 @@ The following page contains CRC cards for the app.
 ### ProfileFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays User info|User|
+|Displays User info|User<br>UserAdapter|
 |Manage User info|User|
 |Sets Tags|Tag|
 |Delete Profile|UserDb|
+|Bar on bottom to access other admin fragments and profile||
 |Contains an admin toggle which for select users, changes the bar on the bottom to contain admin features|Admin|
 |Button to return to previous screen||
 
@@ -214,27 +215,6 @@ The following page contains CRC cards for the app.
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Allows users to report an event|User<br>Event|
-
-### OrganizerListAFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of organizers|UserArrayAdapter|
-|Allows the admin to moderate|Organizer|
-|Bar on bottom to access other admin fragments and profile||
-
-### ProfileListAFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of all users|UserArrayAdapter|
-|Allows the admin to moderate|User|
-|Bar on bottom to access other admin fragments and profile||
-
-### ImageListAFragment 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|Displays a list of event images|EventArrayAdapter|
-|Allows the admin to moderate|Event|
-|Bar on bottom to access other admin fragments and profile||
 
 ## Organizer UI Fragments
 ### EventCreationFragment 
@@ -308,17 +288,19 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Displays a list of Images in events for the Admin|EventDb|
 |Allows Admin to delete Images in the event|EventDb|
+|Bar on bottom to access other admin fragments and profile||
 
 ### AdminNotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays a list of notifications sent to users by event or organizers for the Admin|NotificationDB|
 
-### AdminOrganizerFragment
+### AdminOrganizerFragment 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Displays a list of organizers for the Admin|UserDb<br>UserAdapter|
-|Allows Admin to remove organizers|UserDb|
+|Displays a list of organizers|UserArrayAdapter|
+|Allows the admin to moderate|Organizer|
+|Bar on bottom to access other admin fragments and profile||
 
 ### AdminProfileFragment
 | Responsibilities | Collaborators |
