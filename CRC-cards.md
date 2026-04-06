@@ -137,6 +137,17 @@ The following page contains CRC cards for the app.
 |------------------|---------------|
 |Connects to the firebase database|NotificationDb|
 
+### NotificationSender
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Sends the notifications to users via Firebase Cloud|NotificationDb, UserDb|
+
+### FirebaseNotifcationHandler
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Notify the user that a notification was received|User|
+|Save the notification to the database|NotificationDb|
+
 ### CommentDB
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -266,10 +277,13 @@ The following page contains CRC cards for the app.
 |A map of entrants for a given event|User <br>Event|
 |A button to go back to the previous screen|SignedFragment|
 
-### UserListFragment
+### OrganizerUserListFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
 |Displays the list of all entrants with any status in an event|Event<br>RegistrationList<br>UserArrayAdapter|
+|Organizer can cancel entrants with a popup window to confirm it|UserDb<br>RemoveUserPopUpDialog|
+|Organizer can filter users by status by showing a popup window|FilterUserPopUpDialog|
+|Organizer can view a heat map of users that signed up in their event||
 
 ### SendNotificationDialog
 | Responsibilities | Collaborators |
@@ -285,36 +299,41 @@ The following page contains CRC cards for the app.
 ### FilterUserPopUpDialog
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Filters entrants that were registered in the event by status|RegistrationList<br>Event|
+|Filters entrants that were registered in the event by status|RegistrationList<br>OrganizerUserListFragment|
 
 ### RemoveUserPopUpDialog
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Cancels entrants that were registered in the event|RegistrationList<br>Event|
+|Cancels entrants that were registered in the event|RegistrationList<br>OrganizerUserListFragment|
 
 ## Admin UI Fragments
 
 ### AdminCommentFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Allows Admin to view comments made by users|CommentDb|
+|Displays a list of comments made by users for the Admin|CommentDb|
+|Allows Admin to delete comments|CommentDb|
 
 ### AdminImageFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Allows Admin to view Images in events|EventDb|
+|Displays a list of Images in events for the Admin|EventDb|
+|Allows Admin to delete Images in the event|EventDb|
 
 ### AdminNotificationFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Allows Admin to view notifications sent to users by event or organizers|NotificationDB|
+|Displays a list of notifications sent to users by event or organizers for the Admin|NotificationDB|
 
 ### AdminOrganizerFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Allows Admin to view list of organizers|UserDb|
+|Displays a list of organizers for the Admin|UserDb<br>UserAdapter|
+|Allows Admin to remove organizers|UserDb|
 
 ### AdminProfileFragment
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|||
+|Displays a list of all profiles for the Admin|UserDb<br>UserAdapter|
+|Allows Admin to remove profiles|UserDb|
+|Can filter by organizers|AdminOrganizerFragment|
